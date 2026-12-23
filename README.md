@@ -1,6 +1,4 @@
-# Theoretical AI & Computational Systems
-
-*Independent researcher and systems developer · Creator of **Hashlang***
+# Independent researcher and systems developer · Creator of **Hashlang***
 
 ## Research & Development
 
@@ -12,6 +10,7 @@
 ### Computational theory
 
 - **Hashlang** — An experimental computing architecture I created to explore how AI models can learn to compose cryptographic hash operations into programs.
+- **HashOS** - A self replicating cryptographic linux operating system designed to exist entirely in a single hash representation. 
 - **Closure Semantic Algebra (CSA)** — A mathematical framework I’m developing to study when a simpler representation preserves the information a calculation needs. My proposed semantic compiler applies that idea to scientific computing.
 
 ### Physics & hardware
