@@ -1,22 +1,34 @@
-# Independent researcher and systems developer · Creator of **Hashlang***
+# Independent Researcher & Systems Developer
+
+**Creator of Hashlang** · *Theoretical AI, unconventional computing & computational physics*
+
+I design neural architectures, programming languages and scientific software to test how much computation a change in representation can eliminate.
+
+> **Can a neural network serve as memory without executing a single instruction?**
 
 ## Research & Development
 
-### Artificial intelligence
+### Artificial Intelligence
 
-- **Neural knowledge representation** — I train small networks to read the weights of other models and test whether they can recover facts specific to each model.
-- **Distributed intelligence** — I explore how AI agents and neural networks can divide work across devices with different memory and processing limits.
+- **Project Parasite** — An experimental neural architecture in which a small, active network reads a dormant host’s learned parameters. The host never executes a forward pass.
+- **Neural knowledge representation** — I study how to distinguish a fact encoded by an individual model from patterns shared across an entire population of networks.
+- **Distributed intelligence** — Experiments in partitioning neural inference and coordinating autonomous agents across heterogeneous, memory-constrained hardware.
 
-### Computational theory
+> **Project Parasite · Early result**  
+> On a controlled binary recall task, the reader answered correctly for **512 of 512 unseen miniature hosts**. Swapping hosts reduced accuracy to **53.1%**, close to chance.
 
-- **Hashlang** — An experimental computing architecture I created to explore how AI models can learn to compose cryptographic hash operations into programs.
-- **HashOS** - A self replicating cryptographic linux operating system designed to exist entirely in a single hash representation. 
-- **Closure Semantic Algebra (CSA)** — A mathematical framework I’m developing to study when a simpler representation preserves the information a calculation needs. My proposed semantic compiler applies that idea to scientific computing.
+### Computational Theory & Systems
 
-### Physics & hardware
+- **Hashlang** — An experimental programming language and computing architecture built around SHA-256 primitives. I investigate whether neural models can discover reusable programs within this instruction set.
+- **HashOS** — A design for a self-replicating, Linux-based environment that could bootstrap its interpreter and reconstruct its state from a single cryptographically encoded URL fragment, portable as a QR code.
+- **Closure Semantic Algebra (CSA)** — A mathematical framework for identifying which properties of a dynamical system must survive a change in representation.
+- **Semantic compilation** — A proposed compiler and adaptive runtime that switch mathematical representations as a simulation evolves, subject to explicit error bounds and conservation laws.
 
-- **Computational electromagnetics** — I use GPU simulations to study how coil geometry and phase affect magnetic fields.
-- **Embedded systems** — I build microcontroller displays and prototype instruments for measuring electrical signals.
+### Computational Physics & Hardware
+
+- **Computational electromagnetics** — GPU simulations of magnetic vector potentials, phase cancellation and resonant coupling in multi-coil systems.
+- **Signal processing & instrumentation** — Designs for frequency-selective voltmeters and time-domain power measurement of pulsed waveforms.
+- **Embedded graphics** — Microcontroller firmware for layered OLED displays, real-time waveform rendering and isometric graphics on an 8-bit processor.
 
 ## Technologies
 
@@ -24,5 +36,5 @@
 
 **Scientific computing** &nbsp; `CUDA` `CuPy`
 
-**Platforms** &nbsp; `Linux` `Arduino` `Raspberry Pi` 
+**Platforms** &nbsp; `Linux` `Raspberry Pi` `Arduino` `AVR`
 
