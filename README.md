@@ -1,13 +1,29 @@
-Independent Researcher & Systems Developer
-I explore unconventional approaches to computation, machine intelligence, and the physical systems that make them possible. My work spans theoretical research, software development, and hands-on hardware experimentation.
+# Theoretical AI & Computational Systems
 
-I'm the creator of Hashlang, an experimental computational framework exploring the use of cryptographic primitives as fundamental computational building blocks.
-Research & Development
-- Unconventional Computing — Alternative computational architectures and programming paradigms.
-- Artificial Intelligence — Experimental neural architectures, distributed inference, and autonomous agents.
-- Computational Physics — GPU-accelerated electromagnetic simulations and mathematical modeling.
-- Distributed Systems — Decentralized infrastructure, heterogeneous computing, and resource optimization.
-- Embedded Systems — Microcontrollers, custom instrumentation, and hardware-software integration.
-- Experimental Operating Systems — Browser-native environments and self-contained executable representations.
-Technologies
-Python C/C++ JavaScript CUDA CuPy Linux Arduino Raspberry Pi Godot
+*Independent researcher and systems developer · Creator of **Hashlang***
+
+## Research & Development
+
+### Artificial intelligence
+
+- **Neural knowledge representation** — I train small networks to read the weights of other models and test whether they can recover facts specific to each model.
+- **Distributed intelligence** — I explore how AI agents and neural networks can divide work across devices with different memory and processing limits.
+
+### Computational theory
+
+- **Hashlang** — An experimental computing architecture I created to explore how AI models can learn to compose cryptographic hash operations into programs.
+- **Closure Semantic Algebra (CSA)** — A mathematical framework I’m developing to study when a simpler representation preserves the information a calculation needs. My proposed semantic compiler applies that idea to scientific computing.
+
+### Physics & hardware
+
+- **Computational electromagnetics** — I use GPU simulations to study how coil geometry and phase affect magnetic fields.
+- **Embedded systems** — I build microcontroller displays and prototype instruments for measuring electrical signals.
+
+## Technologies
+
+**Languages** &nbsp; `Python` `C` `C++` `JavaScript`
+
+**Scientific computing** &nbsp; `CUDA` `CuPy`
+
+**Platforms** &nbsp; `Linux` `Arduino` `Raspberry Pi` 
+
